@@ -1,97 +1,121 @@
-<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2F2118">
+
   <title>KIPANG — Pisang Kipas | Renyah di Luar, Lembut di Dalam</title>
+  <meta name="description" content="KIPANG menghadirkan pisang kipas dan beragam camilan olahan pisang. Renyah di luar, lembut di dalam. Pesan melalui WhatsApp.">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F4TVF1WV52"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-F4TVF1WV52');
+  </script>
+
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'deep-brown': '#2F2118',
-        'on-deep-brown': '#F3E6CC',
-        'cream': '#F3E6CC',
-        'on-cream': '#2F2118',
-        'dark-green': '#26351D',
-        'on-dark-green': '#F3E6CC',
-        'banana-gold': '#E9A72E',
-        'on-banana-gold': '#2F2118',
-        'leaf-green': '#536B35',
-        'on-leaf-green': '#FFFFFF',
-        'soft-gold': '#C98A2E',
-        'on-soft-gold': '#2F2118',
-        'surface': '#FDF9F2',
-        'on-surface': '#2F2118',
-        'surface-container-low': '#F9F2E4',
-        'surface-container': '#F3E6CC',
-        'surface-container-high': '#EEE1C7',
-        'on-surface-variant': '#544339',
-        'outline': '#877367',
-        'outline-variant': '#DAC2B4',
-        'error': '#BA1A1A',
-        'on-error': '#FFFFFF',
-      },
-      borderRadius: {
-        'sm': '6px',
-        'DEFAULT': '12px',
-        'md': '14px',
-        'lg': '16px',
-        'xl': '24px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '64px',
-        'page-margin': '24px',
-      },
-      fontFamily: {
-        'display': ['"Playfair Display"', 'sans-serif'],
-        'headline': ['"Playfair Display"', 'sans-serif'],
-        'title': ['"Poppins"', 'sans-serif'],
-        'body': ['"Poppins"', 'sans-serif'],
-        'label': ['"Poppins"', 'sans-serif'],
-      },
-      fontSize: {
-        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
-        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
-        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
-        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
-        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
-        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
-        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'surface-enter': '250ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+
+  <!-- Tailwind Configuration -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'deep-brown': '#2F2118',
+            'on-deep-brown': '#F3E6CC',
+            'cream': '#F3E6CC',
+            'on-cream': '#2F2118',
+            'dark-green': '#26351D',
+            'on-dark-green': '#F3E6CC',
+            'banana-gold': '#E9A72E',
+            'on-banana-gold': '#2F2118',
+            'leaf-green': '#536B35',
+            'on-leaf-green': '#FFFFFF',
+            'soft-gold': '#C98A2E',
+            'on-soft-gold': '#2F2118',
+            'surface': '#FDF9F2',
+            'on-surface': '#2F2118',
+            'surface-container-low': '#F9F2E4',
+            'surface-container': '#F3E6CC',
+            'surface-container-high': '#EEE1C7',
+            'on-surface-variant': '#544339',
+            'outline': '#877367',
+            'outline-variant': '#DAC2B4',
+            'error': '#BA1A1A',
+            'on-error': '#FFFFFF'
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '12px',
+            'md': '14px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px'
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'page-margin': '24px'
+          },
+          fontFamily: {
+            'display': ['"Playfair Display"', 'sans-serif'],
+            'headline': ['"Playfair Display"', 'sans-serif'],
+            'title': ['"Poppins"', 'sans-serif'],
+            'body': ['"Poppins"', 'sans-serif'],
+            'label': ['"Poppins"', 'sans-serif']
+          },
+          fontSize: {
+            'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+            'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+            'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '500' }]
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '250ms'
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+
+  <!-- Custom CSS -->
   <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
       display: inline-block;
       width: 1em;
       height: 1em;
@@ -102,58 +126,79 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       direction: ltr;
       vertical-align: middle;
     }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
   </style>
 </head>
-<body class="bg-surface text-on-surface font-body antialiased selection:bg-banana-gold selection:text-on-banana-gold">
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-    <!-- STICKY NAVBAR -->
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-banana-gold selection:text-on-banana-gold">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- NAVBAR -->
     <header class="sticky top-0 z-50 bg-deep-brown text-on-deep-brown border-b border-soft-gold/30 shadow-sm">
       <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 h-20 flex items-center justify-between gap-gutter-md">
-        <!-- Logo KIPANG -->
-        <a href="#beranda" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-banana-gold rounded-lg">
+
+        <a href="#beranda" class="flex items-center gap-gutter-sm shrink-0 rounded-lg">
           <div class="bg-cream rounded-lg px-2 py-1 flex items-center justify-center">
             <img src="logo-kipang.png" alt="Logo KIPANG Pisang Kipas" class="h-10 w-auto object-contain">
           </div>
           <div class="hidden sm:flex flex-col">
-            <span data-design-text-token="title-md" class="font-headline text-title-md text-cream tracking-wide">KIPANG</span>
-            <span data-design-text-token="label-sm" class="font-body text-label-sm text-banana-gold">Pisang Kipas</span>
+            <span class="font-headline text-title-md text-cream tracking-wide">KIPANG</span>
+            <span class="font-body text-label-sm text-banana-gold">Pisang Kipas</span>
           </div>
         </a>
 
-        <!-- Desktop Navigation -->
         <nav aria-label="Navigasi utama" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="#beranda" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-banana-gold transition-colors duration-state-change">Beranda</a>
-          <a href="#tentang-kami" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-banana-gold transition-colors duration-state-change">Tentang Kami</a>
-          <a href="#produk" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-banana-gold transition-colors duration-state-change">Produk</a>
-          <a href="#keunggulan" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-banana-gold transition-colors duration-state-change">Keunggulan</a>
-          <a href="#kontak" data-design-text-token="label-lg" class="font-body text-label-lg text-cream hover:text-banana-gold transition-colors duration-state-change">Kontak</a>
+          <a href="#beranda" class="font-body text-label-lg text-cream hover:text-banana-gold">Beranda</a>
+          <a href="#tentang-kami" class="font-body text-label-lg text-cream hover:text-banana-gold">Tentang Kami</a>
+          <a href="#produk" class="font-body text-label-lg text-cream hover:text-banana-gold">Produk</a>
+          <a href="#keunggulan" class="font-body text-label-lg text-cream hover:text-banana-gold">Keunggulan</a>
+          <a href="#kontak" class="font-body text-label-lg text-cream hover:text-banana-gold">Kontak</a>
         </nav>
 
-        <!-- Right CTA + Mobile Menu Toggle -->
         <div class="flex items-center gap-gutter-sm">
-          <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20produk%20KIPANG." target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-6 py-3 border-2 border-transparent rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-banana-gold transition-colors duration-state-change shadow-sm">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-            <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Sekarang</span>
+          <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20produk%20KIPANG."
+             target="_blank" rel="noopener noreferrer"
+             class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span class="font-body text-label-lg">Pesan Sekarang</span>
           </a>
 
-          <button id="mobile-menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-green text-on-dark-green hover:bg-banana-gold hover:text-on-banana-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-banana-gold transition-colors duration-state-change cursor-pointer">
-            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          <button id="mobile-menu-toggle" type="button"
+                  aria-label="Buka menu navigasi"
+                  aria-expanded="false"
+                  aria-controls="mobile-menu"
+                  class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-green text-on-dark-green hover:bg-banana-gold hover:text-on-banana-gold">
+            <span id="mobile-menu-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
           </button>
         </div>
       </div>
 
-      <!-- Mobile Navigation Drawer -->
+      <!-- MOBILE MENU -->
       <div id="mobile-menu" class="hidden lg:hidden bg-deep-brown border-t border-soft-gold/30 px-gutter-lg py-gutter-lg">
         <nav aria-label="Navigasi mobile" class="flex flex-col gap-gutter-md">
-          <a href="#beranda" data-design-text-token="title-md" class="mobile-nav-link font-body text-title-md text-cream hover:text-banana-gold py-1">Beranda</a>
-          <a href="#tentang-kami" data-design-text-token="title-md" class="mobile-nav-link font-body text-title-md text-cream hover:text-banana-gold py-1">Tentang Kami</a>
-          <a href="#produk" data-design-text-token="title-md" class="mobile-nav-link font-body text-title-md text-cream hover:text-banana-gold py-1">Produk</a>
-          <a href="#keunggulan" data-design-text-token="title-md" class="mobile-nav-link font-body text-title-md text-cream hover:text-banana-gold py-1">Keunggulan</a>
-          <a href="#kontak" data-design-text-token="title-md" class="mobile-nav-link font-body text-title-md text-cream hover:text-banana-gold py-1">Kontak</a>
-          <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20produk%20KIPANG." target="_blank" rel="noopener noreferrer" class="mt-2 inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-            <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Sekarang</span>
+          <a href="#beranda" class="mobile-nav-link font-body text-title-md text-cream py-1">Beranda</a>
+          <a href="#tentang-kami" class="mobile-nav-link font-body text-title-md text-cream py-1">Tentang Kami</a>
+          <a href="#produk" class="mobile-nav-link font-body text-title-md text-cream py-1">Produk</a>
+          <a href="#keunggulan" class="mobile-nav-link font-body text-title-md text-cream py-1">Keunggulan</a>
+          <a href="#kontak" class="mobile-nav-link font-body text-title-md text-cream py-1">Kontak</a>
+          <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20produk%20KIPANG."
+             target="_blank" rel="noopener noreferrer"
+             class="mt-2 inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-banana-gold text-on-banana-gold">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span class="font-body text-label-lg">Pesan Sekarang</span>
           </a>
         </nav>
       </div>
@@ -161,132 +206,129 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main class="flex-1">
 
-      <!-- 3. HERO SECTION -->
+      <!-- HERO -->
       <section id="beranda" class="relative overflow-hidden bg-deep-brown text-on-deep-brown py-gutter-xl md:py-20">
-        <!-- Decorative Banana Leaf SVG Accent -->
         <svg aria-hidden="true" class="pointer-events-none absolute -right-24 -top-16 w-80 h-80 text-dark-green opacity-60" viewBox="0 0 200 200" fill="currentColor">
           <path d="M180,20 C120,25 65,65 30,130 C22,145 18,162 20,180 C38,182 55,178 70,170 C135,135 175,80 180,20 Z"></path>
         </svg>
 
         <div class="relative max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
-          <!-- Left Column -->
           <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
             <div class="inline-flex items-center gap-gutter-sm w-fit px-4 py-1.5 rounded-full bg-dark-green text-banana-gold border border-leaf-green">
-              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">eco</span>
-              <span data-design-text-token="label-md" class="font-body text-label-md tracking-wider uppercase">KENALAN DENGAN KIPANG</span>
+              <span class="material-symbols-outlined" aria-hidden="true">eco</span>
+              <span class="font-body text-label-md tracking-wider uppercase">KENALAN DENGAN KIPANG</span>
             </div>
 
-            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-cream text-balance">
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-cream">
               Kipang, Pisang Kipas yang Bikin Nagih!
             </h1>
 
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-cream/90 max-w-prose text-pretty">
+            <p class="font-body text-body-lg text-cream/90 max-w-prose">
               Kenali nikmatnya pisang kipas dengan tekstur renyah dan cita rasa pisang yang menggugah selera. KIPANG hadir sebagai pilihan camilan untuk menemani berbagai momen santai kamu.
             </p>
 
             <div class="flex flex-wrap items-center gap-gutter-md pt-1">
-              <a href="#produk" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 border-2 border-transparent rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-banana-gold transition-colors duration-state-change shadow-md">
-                <span data-design-text-token="label-lg" class="font-body text-label-lg">Lihat Produk</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              <a href="#produk" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold shadow-md">
+                <span class="font-body text-label-lg">Lihat Produk</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_downward</span>
               </a>
 
-              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Pisang%20Kipas%20KIPANG." target="_blank" rel="noopener noreferrer" data-component-id="button-outline-light" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full border-2 border-cream text-cream hover:bg-cream hover:text-on-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream transition-colors duration-state-change">
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Sekarang</span>
+              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Pisang%20Kipas%20KIPANG."
+                 target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full border-2 border-cream text-cream hover:bg-cream hover:text-on-cream">
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                <span class="font-body text-label-lg">Pesan Sekarang</span>
               </a>
             </div>
 
             <div class="flex items-center gap-gutter-sm pt-2 border-t border-soft-gold/30">
-              <span class="material-symbols-outlined text-banana-gold text-title-md" aria-hidden="true">verified</span>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-banana-gold">
-                Dari Pisang Lokal untuk Cerita yang Lebih Besar.
-              </p>
+              <span class="material-symbols-outlined text-banana-gold" aria-hidden="true">verified</span>
+              <p class="font-body text-body-md text-banana-gold">Dari Pisang Lokal untuk Cerita yang Lebih Besar.</p>
             </div>
           </div>
 
-          <!-- Right Column: Real Product Photo -->
           <div class="lg:col-span-6">
             <div class="relative rounded-xl overflow-hidden border-2 border-banana-gold/40 shadow-xl bg-dark-green">
-              <img src="pisang-kipas.png" alt="Pisang Kipas Goreng KIPANG yang renyah keemasan di atas tampah bambu" class="w-full h-auto object-cover aspect-[16/10]">
+              <img src="pisang-kipas.png"
+                   alt="Pisang Kipas Goreng KIPANG yang renyah keemasan"
+                   class="w-full h-auto object-cover aspect-[16/10]">
               <div class="bg-dark-green/95 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md border-t border-leaf-green/50">
                 <div class="flex items-center gap-gutter-sm">
-                  <span class="material-symbols-outlined text-banana-gold text-title-lg" aria-hidden="true">restaurant</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-cream">Renyah di Luar, Lembut di Dalam.</span>
+                  <span class="material-symbols-outlined text-banana-gold" aria-hidden="true">restaurant</span>
+                  <span class="font-body text-label-lg text-cream">Renyah di Luar, Lembut di Dalam.</span>
                 </div>
-                <span data-design-text-token="label-md" class="font-body text-label-md px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold shrink-0">Produk Utama</span>
+                <span class="font-body text-label-md px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold shrink-0">Produk Utama</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 4. BRAND HIGHLIGHTS -->
+      <!-- BRAND HIGHLIGHTS -->
       <section aria-label="Sorotan Brand KIPANG" class="bg-cream text-on-cream border-b border-outline-variant py-gutter-lg">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
           <div class="flex items-center gap-gutter-md">
             <div class="w-12 h-12 rounded-full bg-leaf-green text-on-leaf-green flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">nutrition</span>
+              <span class="material-symbols-outlined" aria-hidden="true">nutrition</span>
             </div>
             <div>
-              <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-cream">Camilan Berbahan Pisang</h2>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Olahan pisang lokal dengan rasa autentik</p>
+              <h2 class="font-body text-title-md">Camilan Berbahan Pisang</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Olahan pisang lokal dengan rasa autentik</p>
             </div>
           </div>
 
           <div class="flex items-center gap-gutter-md">
             <div class="w-12 h-12 rounded-full bg-banana-gold text-on-banana-gold flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">inventory_2</span>
+              <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
             </div>
             <div>
-              <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-cream">Pilihan Produk KIPANG</h2>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">5 varian olahan pisang siap dinikmati</p>
+              <h2 class="font-body text-title-md">Pilihan Produk KIPANG</h2>
+              <p class="font-body text-body-md text-on-surface-variant">5 varian olahan pisang siap dinikmati</p>
             </div>
           </div>
 
           <div class="flex items-center gap-gutter-md">
             <div class="w-12 h-12 rounded-full bg-deep-brown text-on-deep-brown flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">coffee</span>
+              <span class="material-symbols-outlined" aria-hidden="true">coffee</span>
             </div>
             <div>
-              <h2 data-design-text-token="title-md" class="font-body text-title-md text-on-cream">Cocok untuk Teman Bersantai</h2>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pas menemani momen bersama keluarga</p>
+              <h2 class="font-body text-title-md">Cocok untuk Teman Bersantai</h2>
+              <p class="font-body text-body-md text-on-surface-variant">Pas menemani momen bersama keluarga</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 5. ABOUT US / TENTANG KIPANG -->
+      <!-- TENTANG KAMI -->
       <section id="tentang-kami" class="bg-surface text-on-surface py-16 md:py-20">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
-          <!-- Left Column: Label, Headline & Product Visual -->
           <div class="lg:col-span-5 flex flex-col gap-gutter-md">
             <div class="inline-flex items-center gap-gutter-sm w-fit px-3.5 py-1 rounded-full bg-surface-container text-leaf-green border border-outline-variant">
-              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">spa</span>
-              <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider">TENTANG KAMI</span>
+              <span class="material-symbols-outlined" aria-hidden="true">spa</span>
+              <span class="font-body text-label-md uppercase tracking-wider">TENTANG KAMI</span>
             </div>
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">
               Lebih dari Sekadar Camilan Pisang.
             </h2>
             <div class="relative mt-2 rounded-xl overflow-hidden border border-outline-variant shadow-sm bg-cream">
-              <img src="pisang-kipas.png" alt="Sajian Pisang Kipas KIPANG dengan daun pisang" class="w-full h-56 object-cover">
+              <img src="pisang-kipas.png" alt="Sajian Pisang Kipas KIPANG" class="w-full h-56 object-cover">
             </div>
           </div>
 
-          <!-- Right Column: Story & Brand Closing -->
           <div class="lg:col-span-7 bg-surface-container-low border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
             <div class="flex items-center gap-gutter-md">
               <img src="logo-kipang.png" alt="Logo KIPANG" class="h-14 w-auto object-contain">
               <div class="h-10 w-px bg-outline-variant"></div>
-              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-brown">Renyah di Luar, Lembut di Dalam.</span>
+              <span class="font-headline text-headline-md text-deep-brown">Renyah di Luar, Lembut di Dalam.</span>
             </div>
 
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            <p class="font-body text-body-lg text-on-surface-variant">
               KIPANG merupakan brand UMKM yang menghadirkan olahan pisang dengan cita rasa yang nikmat dan karakter produk yang khas. Berawal dari pisang kipas sebagai produk utama, KIPANG ingin memperkenalkan camilan berbahan pisang yang dapat dinikmati dalam berbagai kesempatan.
             </p>
 
             <div class="bg-cream rounded-lg px-gutter-lg py-gutter-md border border-soft-gold/40 flex items-center gap-gutter-md">
               <span class="material-symbols-outlined text-leaf-green text-headline-md shrink-0" aria-hidden="true">eco</span>
-              <p data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-brown">
+              <p class="font-headline text-title-lg text-deep-brown">
                 KIPANG – Dari Pisang Lokal untuk Cerita yang Lebih Besar.
               </p>
             </div>
@@ -294,160 +336,164 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- 6. PRODUCT CATALOG / PRODUK KAMI -->
+      <!-- PRODUK -->
       <section id="produk" class="bg-surface-container-low text-on-surface py-16 md:py-20 border-y border-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 flex flex-col gap-gutter-xl">
-          <!-- Section Header -->
           <div class="max-w-2xl flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-leaf-green">KATALOG PRODUK KIPANG</span>
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
-              Temukan Favoritmu di KIPANG
-            </h2>
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
-              Beragam pilihan olahan pisang yang siap menemani waktu santaimu.
-            </p>
+            <span class="font-body text-label-md uppercase tracking-wider text-leaf-green">KATALOG PRODUK KIPANG</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">Temukan Favoritmu di KIPANG</h2>
+            <p class="font-body text-body-lg text-on-surface-variant">Beragam pilihan olahan pisang yang siap menemani waktu santaimu.</p>
           </div>
 
-          <!-- Product Grid: 3 columns desktop, 1-2 mobile -->
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
 
-            <!-- Product 1: Pisang Kipas Frozen -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform duration-state-change">
+            <!-- PRODUK 1 -->
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform">
               <div class="flex flex-col gap-gutter-md">
                 <div class="relative overflow-hidden rounded-lg bg-cream aspect-square">
-                  <img src="pisang-kipas-frozen.png" alt="Pisang Kipas Frozen KIPANG" class="w-full h-full object-cover">
-                  <span data-design-text-token="label-md" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md shadow-sm">Promo</span>
+                  <img src="pisang-kipas-frozen.png" alt="Pisang Kipas Frozen KIPANG" class="w-full h-full object-cover" loading="lazy">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md">Promo</span>
                 </div>
                 <header class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-md" class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Isi: 1 pack (10 pcs)</span>
-                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pisang Kipas Frozen</h3>
+                  <span class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Isi: 1 pack (10 pcs)</span>
+                  <h3 class="font-headline text-headline-md">Pisang Kipas Frozen</h3>
                 </header>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Pisang kipas yang telah dipersiapkan dalam kondisi beku sehingga praktis disimpan dan digoreng kapan saja.
                 </p>
               </div>
               <footer class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
-                <div class="flex items-baseline gap-gutter-sm tabular-nums">
-                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-deep-brown">Rp29.990</span>
-                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant line-through">Rp32.990</span>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-body text-title-lg text-deep-brown">Rp29.990</span>
+                  <span class="font-body text-body-md text-on-surface-variant line-through">Rp32.990</span>
                 </div>
-                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Pisang%20Kipas%20Frozen%20(1%20pack%20isi%2010%20pcs)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Produk</span>
+                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Pisang%20Kipas%20Frozen%20(1%20pack%20isi%2010%20pcs)."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span class="font-body text-label-lg">Pesan Produk</span>
                 </a>
               </footer>
             </article>
 
-            <!-- Product 2: Keripik Pisang -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform duration-state-change">
+            <!-- PRODUK 2 -->
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform">
               <div class="flex flex-col gap-gutter-md">
                 <div class="relative overflow-hidden rounded-lg bg-cream aspect-square">
-                  <img src="keripik-pisang.jpeg" alt="Keripik Pisang KIPANG" class="w-full h-full object-cover">
-                  <span data-design-text-token="label-md" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md shadow-sm">Promo</span>
+                  <img src="keripik-pisang.jpeg" alt="Keripik Pisang KIPANG" class="w-full h-full object-cover" loading="lazy">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md">Promo</span>
                 </div>
                 <header class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-md" class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Variasi: 500 gram &amp; 1 kg</span>
-                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Keripik Pisang</h3>
+                  <span class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Variasi: 500 gram &amp; 1 kg</span>
+                  <h3 class="font-headline text-headline-md">Keripik Pisang</h3>
                 </header>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Irisan pisang yang diolah menjadi camilan dengan tekstur renyah dan cita rasa khas pisang.
                 </p>
               </div>
               <footer class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
                 <div class="flex flex-col gap-0.5">
-                  <div class="flex items-baseline gap-gutter-sm tabular-nums">
-                    <span data-design-text-token="title-lg" class="font-body text-title-lg text-deep-brown">Rp34.999</span>
-                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant line-through">Rp37.999</span>
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span class="font-body text-title-lg text-deep-brown">Rp34.999</span>
+                    <span class="font-body text-body-md text-on-surface-variant line-through">Rp37.999</span>
                   </div>
-                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Konfirmasi harga variasi 500g / 1kg via WhatsApp</span>
+                  <span class="font-body text-label-sm text-on-surface-variant">Konfirmasi harga variasi 500g / 1kg via WhatsApp</span>
                 </div>
-                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Keripik%20Pisang%20(mohon%20info%20variasi%20500%20gram%20%2F%201%20kg)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Produk</span>
+                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Keripik%20Pisang%20(mohon%20info%20variasi%20500%20gram%20%2F%201%20kg)."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span class="font-body text-label-lg">Pesan Produk</span>
                 </a>
               </footer>
             </article>
 
-            <!-- Product 3: Pisang Sale Lidah -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform duration-state-change">
+            <!-- PRODUK 3 -->
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform">
               <div class="flex flex-col gap-gutter-md">
                 <div class="relative overflow-hidden rounded-lg bg-cream aspect-square">
-                  <img src="pisang-sale-lidah.jpeg" alt="Pisang Sale Lidah KIPANG" class="w-full h-full object-cover">
-                  <span data-design-text-token="label-md" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md shadow-sm">Promo</span>
+                  <img src="pisang-sale-lidah.jpeg" alt="Pisang Sale Lidah KIPANG" class="w-full h-full object-cover" loading="lazy">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md">Promo</span>
                 </div>
                 <header class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-md" class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Variasi: 250 gram &amp; 500 gram</span>
-                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pisang Sale Lidah</h3>
+                  <span class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Variasi: 250 gram &amp; 500 gram</span>
+                  <h3 class="font-headline text-headline-md">Pisang Sale Lidah</h3>
                 </header>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Camilan tradisional berbahan pisang dengan bentuk khas menyerupai lidah dan cita rasa manis.
                 </p>
               </div>
               <footer class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
                 <div class="flex flex-col gap-0.5">
-                  <div class="flex items-baseline gap-gutter-sm tabular-nums">
-                    <span data-design-text-token="title-lg" class="font-body text-title-lg text-deep-brown">Rp19.999</span>
-                    <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant line-through">Rp22.999</span>
+                  <div class="flex items-baseline gap-gutter-sm">
+                    <span class="font-body text-title-lg text-deep-brown">Rp19.999</span>
+                    <span class="font-body text-body-md text-on-surface-variant line-through">Rp22.999</span>
                   </div>
-                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Konfirmasi harga variasi 250g / 500g via WhatsApp</span>
+                  <span class="font-body text-label-sm text-on-surface-variant">Konfirmasi harga variasi 250g / 500g via WhatsApp</span>
                 </div>
-                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Pisang%20Sale%20Lidah%20(mohon%20info%20variasi%20250%20gram%20%2F%20500%20gram)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Produk</span>
+                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Pisang%20Sale%20Lidah%20(mohon%20info%20variasi%20250%20gram%20%2F%20500%20gram)."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span class="font-body text-label-lg">Pesan Produk</span>
                 </a>
               </footer>
             </article>
 
-            <!-- Product 4: Bolen Pisang Coklat -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform duration-state-change">
+            <!-- PRODUK 4 -->
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform">
               <div class="flex flex-col gap-gutter-md">
                 <div class="relative overflow-hidden rounded-lg bg-cream aspect-square">
-                  <img src="bolen-pisang-coklat.jpeg" alt="Bolen Pisang Coklat KIPANG" class="w-full h-full object-cover">
-                  <span data-design-text-token="label-md" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md shadow-sm">Promo</span>
+                  <img src="bolen-pisang-coklat.jpeg" alt="Bolen Pisang Coklat KIPANG" class="w-full h-full object-cover" loading="lazy">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md">Promo</span>
                 </div>
                 <header class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-md" class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Isi: Original 8 pcs</span>
-                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Bolen Pisang Coklat</h3>
+                  <span class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Isi: Original 8 pcs</span>
+                  <h3 class="font-headline text-headline-md">Bolen Pisang Coklat</h3>
                 </header>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Perpaduan pisang dan cokelat yang dibalut kulit pastry berlapis.
                 </p>
               </div>
               <footer class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
-                <div class="flex items-baseline gap-gutter-sm tabular-nums">
-                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-deep-brown">Rp31.999</span>
-                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant line-through">Rp34.999</span>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-body text-title-lg text-deep-brown">Rp31.999</span>
+                  <span class="font-body text-body-md text-on-surface-variant line-through">Rp34.999</span>
                 </div>
-                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Bolen%20Pisang%20Coklat%20(Original%208%20pcs)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Produk</span>
+                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Bolen%20Pisang%20Coklat%20(Original%208%20pcs)."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span class="font-body text-label-lg">Pesan Produk</span>
                 </a>
               </footer>
             </article>
 
-            <!-- Product 5: Bolu Pisang -->
-            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform duration-state-change">
+            <!-- PRODUK 5 -->
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-md flex flex-col justify-between gap-gutter-md shadow-sm hover:-translate-y-1 transition-transform">
               <div class="flex flex-col gap-gutter-md">
                 <div class="relative overflow-hidden rounded-lg bg-cream aspect-square">
-                  <img src="bolu-pisang.jpeg" alt="Bolu Pisang KIPANG" class="w-full h-full object-cover">
-                  <span data-design-text-token="label-md" class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md shadow-sm">Promo</span>
+                  <img src="bolu-pisang.jpeg" alt="Bolu Pisang KIPANG" class="w-full h-full object-cover" loading="lazy">
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-banana-gold text-on-banana-gold font-body text-label-md">Promo</span>
                 </div>
                 <header class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-md" class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Variasi: Original 1 kotak</span>
-                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Bolu Pisang</h3>
+                  <span class="inline-flex w-fit px-3 py-1 rounded-full bg-cream text-on-cream font-body text-label-md">Variasi: Original 1 kotak</span>
+                  <h3 class="font-headline text-headline-md">Bolu Pisang</h3>
                 </header>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Bolu pisang panggang dengan tekstur lembut dan aroma pisang.
                 </p>
               </div>
               <footer class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
-                <div class="flex items-baseline gap-gutter-sm tabular-nums">
-                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-deep-brown">Rp44.999</span>
-                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant line-through">Rp49.999</span>
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span class="font-body text-title-lg text-deep-brown">Rp44.999</span>
+                  <span class="font-body text-body-md text-on-surface-variant line-through">Rp49.999</span>
                 </div>
-                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Bolu%20Pisang%20(Original%201%20kotak)." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Pesan Produk</span>
+                <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memesan%20Bolu%20Pisang%20(Original%201%20kotak)."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span class="font-body text-label-lg">Pesan Produk</span>
                 </a>
               </footer>
             </article>
@@ -456,177 +502,151 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- 7. WHY CHOOSE KIPANG / KEUNGGULAN -->
+      <!-- KEUNGGULAN -->
       <section id="keunggulan" class="bg-cream text-on-cream py-16 md:py-20">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 flex flex-col gap-gutter-xl">
           <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-leaf-green">KEUNGGULAN KIPANG</span>
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-cream text-balance">
-              Kenapa Harus Pilih KIPANG?
-            </h2>
+            <span class="font-body text-label-md uppercase tracking-wider text-leaf-green">KEUNGGULAN KIPANG</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">Kenapa Harus Pilih KIPANG?</h2>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
               <div class="w-12 h-12 rounded-lg bg-banana-gold text-on-banana-gold flex items-center justify-center">
-                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">eco</span>
+                <span class="material-symbols-outlined" aria-hidden="true">eco</span>
               </div>
-              <header>
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Cita Rasa Pisang</h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                Menghadirkan camilan dengan cita rasa khas pisang.
-              </p>
+              <h3 class="font-headline text-headline-md">Cita Rasa Pisang</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Menghadirkan camilan dengan cita rasa khas pisang.</p>
             </article>
 
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
               <div class="w-12 h-12 rounded-lg bg-leaf-green text-on-leaf-green flex items-center justify-center">
-                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">grid_view</span>
+                <span class="material-symbols-outlined" aria-hidden="true">grid_view</span>
               </div>
-              <header>
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Pilihan Beragam</h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                Tersedia berbagai olahan pisang untuk menemani waktu santai.
-              </p>
+              <h3 class="font-headline text-headline-md">Pilihan Beragam</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Tersedia berbagai olahan pisang untuk menemani waktu santai.</p>
             </article>
 
-            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <article class="h-full bg-surface border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
               <div class="w-12 h-12 rounded-lg bg-deep-brown text-on-deep-brown flex items-center justify-center">
-                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">schedule</span>
+                <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
               </div>
-              <header>
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Praktis Dinikmati</h3>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                Pilihan camilan yang cocok untuk berbagai kesempatan.
-              </p>
+              <h3 class="font-headline text-headline-md">Praktis Dinikmati</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Pilihan camilan yang cocok untuk berbagai kesempatan.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- 8. PROMOTIONAL CTA SECTION -->
+      <!-- PROMO -->
       <section class="bg-deep-brown text-on-deep-brown py-16 md:py-20">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
           <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-cream text-balance">
-              Sudah Siap Menikmati KIPANG?
-            </h2>
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-cream/90 max-w-prose text-pretty">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-cream">Sudah Siap Menikmati KIPANG?</h2>
+            <p class="font-body text-body-lg text-cream/90 max-w-prose">
               Temukan pilihan camilan pisang favoritmu dan nikmati momen santai bersama KIPANG.
             </p>
             <div class="flex flex-wrap items-center gap-gutter-md">
-              <a href="#kontak" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 border-2 border-transparent rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold transition-colors duration-state-change shadow-md">
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
-                <span data-design-text-token="label-lg" class="font-body text-label-lg">Belanja di Shopee</span>
+              <!-- Ganti URL di bawah dengan link toko Shopee KIPANG yang sebenarnya -->
+              <a href="https://shopee.co.id/" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold shadow-md">
+                <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+                <span class="font-body text-label-lg">Belanja di Shopee</span>
               </a>
-              <a href="#kontak" data-component-id="button-outline-light" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full border-2 border-cream text-cream hover:bg-cream hover:text-on-cream transition-colors duration-state-change">
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
-                <span data-design-text-token="label-lg" class="font-body text-label-lg">Hubungi Kami</span>
+              <a href="#kontak" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full border-2 border-cream text-cream hover:bg-cream hover:text-on-cream">
+                <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                <span class="font-body text-label-lg">Hubungi Kami</span>
               </a>
             </div>
           </div>
 
           <div class="lg:col-span-5">
             <div class="rounded-xl overflow-hidden border-2 border-soft-gold/40 shadow-lg">
-              <img src="pisang-kipas.png" alt="Pisang Kipas KIPANG siap dinikmati" class="w-full h-64 object-cover">
+              <img src="pisang-kipas.png" alt="Pisang Kipas KIPANG siap dinikmati" class="w-full h-64 object-cover" loading="lazy">
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 9. TESTIMONIAL / INTERACTION SECTION -->
+      <!-- ULASAN -->
       <section class="bg-surface text-on-surface py-16 md:py-20">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 flex flex-col gap-gutter-xl">
           <div class="text-center max-w-2xl mx-auto flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-leaf-green">ULASAN PELANGGAN</span>
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
-              Apa Kata Mereka Tentang KIPANG?
-            </h2>
-            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            <span class="font-body text-label-md uppercase tracking-wider text-leaf-green">ULASAN PELANGGAN</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">Apa Kata Mereka Tentang KIPANG?</h2>
+            <p class="font-body text-body-md text-on-surface-variant">
               Belum ada ulasan yang ditampilkan saat ini. Sudah mencoba produk KIPANG? Bagikan pengalamanmu setelah membeli!
             </p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-            <!-- Slot Testimonial 1 -->
             <article class="h-full bg-surface-container-low border border-dashed border-outline rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
               <div class="flex flex-col gap-gutter-sm">
                 <div class="w-10 h-10 rounded-full bg-cream text-deep-brown flex items-center justify-center">
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">rate_review</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">rate_review</span>
                 </div>
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Bagikan Ulasan Pisang Kipas</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                  Ceritakan pengalamanmu menikmati Pisang Kipas Frozen KIPANG bersama keluarga di rumah.
-                </p>
+                <h3 class="font-body text-title-md">Bagikan Ulasan Pisang Kipas</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Ceritakan pengalamanmu menikmati Pisang Kipas Frozen KIPANG bersama keluarga di rumah.</p>
               </div>
-              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memberikan%20ulasan%20untuk%20produk%20KIPANG%20yang%20sudah%20saya%20beli." target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-leaf-green hover:text-dark-green">
-                <span>Kirim Ulasan via WhatsApp</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memberikan%20ulasan%20untuk%20produk%20KIPANG%20yang%20sudah%20saya%20beli."
+                 target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-leaf-green">
+                Kirim Ulasan via WhatsApp
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
             </article>
 
-            <!-- Slot Testimonial 2 -->
             <article class="h-full bg-surface-container-low border border-dashed border-outline rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
               <div class="flex flex-col gap-gutter-sm">
                 <div class="w-10 h-10 rounded-full bg-cream text-deep-brown flex items-center justify-center">
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">forum</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">forum</span>
                 </div>
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Kesan Camilan Favoritmu</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                  Suka dengan Keripik Pisang atau Pisang Sale Lidah? Masukan kamu membantu KIPANG terus bertumbuh.
-                </p>
+                <h3 class="font-body text-title-md">Kesan Camilan Favoritmu</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Suka dengan Keripik Pisang atau Pisang Sale Lidah? Masukan kamu membantu KIPANG terus bertumbuh.</p>
               </div>
-              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memberikan%20ulasan%20untuk%20produk%20KIPANG%20yang%20sudah%20saya%20beli." target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-leaf-green hover:text-dark-green">
-                <span>Kirim Ulasan via WhatsApp</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memberikan%20ulasan%20untuk%20produk%20KIPANG%20yang%20sudah%20saya%20beli."
+                 target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-leaf-green">
+                Kirim Ulasan via WhatsApp
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
             </article>
 
-            <!-- Slot Testimonial 3 -->
             <article class="h-full bg-surface-container-low border border-dashed border-outline rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
               <div class="flex flex-col gap-gutter-sm">
                 <div class="w-10 h-10 rounded-full bg-cream text-deep-brown flex items-center justify-center">
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">thumb_up</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">thumb_up</span>
                 </div>
-                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Cerita Momen Santaimu</h3>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                  Bagikan pendapatmu setelah mencoba Bolen Pisang Coklat atau Bolu Pisang panggang dari KIPANG.
-                </p>
+                <h3 class="font-body text-title-md">Cerita Momen Santaimu</h3>
+                <p class="font-body text-body-md text-on-surface-variant">Bagikan pendapatmu setelah mencoba Bolen Pisang Coklat atau Bolu Pisang panggang dari KIPANG.</p>
               </div>
-              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memberikan%20ulasan%20untuk%20produk%20KIPANG%20yang%20sudah%20saya%20beli." target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-leaf-green hover:text-dark-green">
-                <span>Kirim Ulasan via WhatsApp</span>
-                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              <a href="https://wa.me/628884698793?text=Halo%20KIPANG%2C%20saya%20ingin%20memberikan%20ulasan%20untuk%20produk%20KIPANG%20yang%20sudah%20saya%20beli."
+                 target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-leaf-green">
+                Kirim Ulasan via WhatsApp
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
               </a>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- 10. CONTACT / PEMESANAN -->
+      <!-- KONTAK -->
       <section id="kontak" class="bg-cream text-on-cream py-16 md:py-20 border-y border-outline-variant">
         <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-start">
-          <!-- Left Column -->
+
           <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
             <div class="flex flex-col gap-gutter-sm">
-              <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-leaf-green">KONTAK &amp; PEMESANAN</span>
-              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-cream text-balance">
-                Ingin Pesan atau Bertanya?
-              </h2>
-              <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
-                Hubungi KIPANG untuk mendapatkan informasi produk dan melakukan pemesanan.
-              </p>
+              <span class="font-body text-label-md uppercase tracking-wider text-leaf-green">KONTAK &amp; PEMESANAN</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">Ingin Pesan atau Bertanya?</h2>
+              <p class="font-body text-body-lg text-on-surface-variant">Hubungi KIPANG untuk mendapatkan informasi produk dan melakukan pemesanan.</p>
             </div>
 
             <div class="flex flex-col gap-gutter-md">
               <div class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center gap-gutter-md">
                 <div class="w-11 h-11 rounded-lg bg-leaf-green text-on-leaf-green flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
                 </div>
                 <div>
-                  <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant block">WhatsApp Bisnis KIPANG</span>
-                  <a href="https://wa.me/628884698793" target="_blank" rel="noopener noreferrer" data-design-text-token="title-md" class="font-body text-title-md text-deep-brown hover:text-leaf-green tabular-nums">
+                  <span class="font-body text-label-md text-on-surface-variant block">WhatsApp Bisnis KIPANG</span>
+                  <a href="https://wa.me/628884698793" target="_blank" rel="noopener noreferrer" class="font-body text-title-md text-deep-brown hover:text-leaf-green">
                     0888 4698 793
                   </a>
                 </div>
@@ -634,41 +654,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
               <div class="bg-surface border border-outline-variant rounded-xl p-gutter-md flex items-center gap-gutter-md">
                 <div class="w-11 h-11 rounded-lg bg-banana-gold text-on-banana-gold flex items-center justify-center shrink-0">
-                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
                 </div>
                 <div>
-                  <span data-design-text-token="label-md" class="font-body text-label-md text-on-surface-variant block">Alternatif Pembelian</span>
-                  <p data-design-text-token="body-md" class="font-body text-body-md text-deep-brown">
-                    Produk KIPANG juga tersedia melalui <span class="font-semibold">Shopee</span>.
-                  </p>
+                  <span class="font-body text-label-md text-on-surface-variant block">Alternatif Pembelian</span>
+                  <p class="font-body text-body-md text-deep-brown">Produk KIPANG juga tersedia melalui <span class="font-semibold">Shopee</span>.</p>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Right Column: Order Form Card -->
+          <!-- FORM PEMESANAN -->
           <div class="lg:col-span-7">
             <div class="bg-surface border border-outline-variant rounded-xl p-gutter-lg md:p-gutter-xl shadow-sm">
-              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface mb-gutter-md">
-                Formulir Pemesanan WhatsApp
-              </h3>
+              <h3 class="font-headline text-headline-md text-on-surface mb-gutter-md">Formulir Pemesanan WhatsApp</h3>
 
               <form id="kipang-order-form" novalidate class="flex flex-col gap-gutter-md">
-                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Nama lengkap</span>
-                  <input id="order-name" name="name" type="text" required placeholder="Contoh: Siti Rahmawati" class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-lg text-on-surface">Nama lengkap</span>
+                  <input id="order-name" name="name" type="text" required maxlength="100" autocomplete="name"
+                         placeholder="Contoh: Siti Rahmawati"
+                         class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
                 </label>
 
-                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Nomor WhatsApp</span>
-                  <input id="order-phone" name="phone" type="tel" inputmode="numeric" required placeholder="Contoh: 081234567890" class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-body text-label-lg text-on-surface">Nomor WhatsApp</span>
+                  <input id="order-phone" name="phone" type="tel" inputmode="numeric" required autocomplete="tel"
+                         placeholder="Contoh: 081234567890"
+                         class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface placeholder:text-outline focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
                 </label>
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
                   <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
-                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Pilihan produk</span>
-                    <select id="order-product" name="product" required class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
-                      <option value>-- Pilih produk KIPANG --</option>
+                    <span class="font-body text-label-lg text-on-surface">Pilihan produk</span>
+                    <select id="order-product" name="product" required
+                            class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
+                      <option value="">-- Pilih produk KIPANG --</option>
                       <option value="Pisang Kipas Frozen (1 pack / 10 pcs)">Pisang Kipas Frozen (1 pack / 10 pcs)</option>
                       <option value="Keripik Pisang (500 gram / 1 kg)">Keripik Pisang (500 gram / 1 kg)</option>
                       <option value="Pisang Sale Lidah (250 gram / 500 gram)">Pisang Sale Lidah (250 gram / 500 gram)</option>
@@ -678,16 +700,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   </label>
 
                   <label class="flex flex-col gap-gutter-xs">
-                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface">Jumlah pesanan</span>
-                    <input id="order-qty" name="qty" type="number" min="1" value="1" required class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface tabular-nums focus:border-banana-gold focus:ring-2 focus:ring-banana-gold">
+                    <span class="font-body text-label-lg text-on-surface">Jumlah pesanan</span>
+                    <input id="order-qty" name="qty" type="number" min="1" max="999" value="1" required
+                           class="w-full rounded-lg border border-outline-variant bg-surface px-4 py-3 font-body text-body-md text-on-surface">
                   </label>
                 </div>
 
-                <div id="order-error" role="alert" class="hidden rounded-lg bg-error text-on-error px-4 py-3 font-body text-body-md"></div>
+                <div id="order-error" role="alert" aria-live="polite"
+                     class="hidden rounded-lg bg-error text-on-error px-4 py-3 font-body text-body-md"></div>
 
-                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-2 w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 border-2 border-transparent rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-banana-gold transition-colors duration-state-change shadow-sm cursor-pointer">
-                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
-                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Kirim Pesanan</span>
+                <button type="submit"
+                        class="mt-2 w-full inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded-full bg-banana-gold text-on-banana-gold hover:bg-soft-gold shadow-sm cursor-pointer">
+                  <span class="material-symbols-outlined" aria-hidden="true">send</span>
+                  <span class="font-body text-label-lg">Kirim Pesanan</span>
                 </button>
               </form>
             </div>
@@ -695,24 +720,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- 11. FAQ / PERTANYAAN UMUM -->
+      <!-- FAQ -->
       <section class="bg-surface text-on-surface py-16 md:py-20">
         <div class="max-w-4xl mx-auto px-gutter-lg md:px-12 flex flex-col gap-gutter-xl">
           <div class="text-center flex flex-col gap-gutter-sm">
-            <span data-design-text-token="label-md" class="font-body text-label-md uppercase tracking-wider text-leaf-green">FAQ</span>
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
-              Pertanyaan Umum
-            </h2>
+            <span class="font-body text-label-md uppercase tracking-wider text-leaf-green">FAQ</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg">Pertanyaan Umum</h2>
           </div>
 
-          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-md">
             <details name="faq-group" open class="group bg-surface-container-low border border-outline-variant rounded-xl px-gutter-lg py-gutter-md">
               <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Apa saja produk yang tersedia di KIPANG?</span>
-                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                <span class="font-body text-title-md">Apa saja produk yang tersedia di KIPANG?</span>
+                <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   KIPANG menyediakan lima pilihan olahan pisang: Pisang Kipas Frozen (1 pack isi 10 pcs), Keripik Pisang (500 gram dan 1 kg), Pisang Sale Lidah (250 gram dan 500 gram), Bolen Pisang Coklat (Original 8 pcs), dan Bolu Pisang (Original 1 kotak).
                 </p>
               </div>
@@ -720,23 +743,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <details name="faq-group" class="group bg-surface-container-low border border-outline-variant rounded-xl px-gutter-lg py-gutter-md">
               <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Bagaimana cara melakukan pemesanan?</span>
-                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                <span class="font-body text-title-md">Bagaimana cara melakukan pemesanan?</span>
+                <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
-                  Kamu bisa menekan tombol &#34;Pesan Produk&#34; pada katalog atau mengisi formulir pemesanan di bagian Kontak untuk langsung terhubung ke WhatsApp bisnis KIPANG dengan pesan otomatis.
+                <p class="font-body text-body-md text-on-surface-variant">
+                  Kamu bisa menekan tombol Pesan Produk pada katalog atau mengisi formulir pemesanan di bagian Kontak untuk langsung terhubung ke WhatsApp bisnis KIPANG dengan pesan otomatis.
                 </p>
               </div>
             </details>
 
             <details name="faq-group" class="group bg-surface-container-low border border-outline-variant rounded-xl px-gutter-lg py-gutter-md">
               <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Apakah KIPANG menerima pesanan melalui WhatsApp?</span>
-                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                <span class="font-body text-title-md">Apakah KIPANG menerima pesanan melalui WhatsApp?</span>
+                <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Ya, kamu dapat memesan maupun menanyakan informasi produk dan variasi harga langsung melalui WhatsApp bisnis KIPANG di nomor 0888 4698 793.
                 </p>
               </div>
@@ -744,11 +767,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <details name="faq-group" class="group bg-surface-container-low border border-outline-variant rounded-xl px-gutter-lg py-gutter-md">
               <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Di mana saya bisa membeli produk KIPANG?</span>
-                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                <span class="font-body text-title-md">Di mana saya bisa membeli produk KIPANG?</span>
+                <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Produk KIPANG dapat dipesan langsung melalui WhatsApp resmi KIPANG (0888 4698 793) maupun melalui toko KIPANG di Shopee.
                 </p>
               </div>
@@ -756,11 +779,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <details name="faq-group" class="group bg-surface-container-low border border-outline-variant rounded-xl px-gutter-lg py-gutter-md">
               <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none">
-                <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Bagaimana cara menyimpan produk Pisang Kipas Frozen?</span>
-                <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
+                <span class="font-body text-title-md">Bagaimana cara menyimpan produk Pisang Kipas Frozen?</span>
+                <span class="material-symbols-outlined text-on-surface-variant group-open:rotate-180 shrink-0" aria-hidden="true">expand_more</span>
               </summary>
               <div class="pt-gutter-md mt-gutter-md border-t border-outline-variant">
-                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                <p class="font-body text-body-md text-on-surface-variant">
                   Pisang Kipas Frozen telah dipersiapkan dalam kondisi beku sehingga dapat disimpan di dalam freezer agar tetap praktis untuk digoreng kapan saja saat ingin dinikmati.
                 </p>
               </div>
@@ -771,69 +794,66 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     </main>
 
-    <!-- 12. FOOTER -->
+    <!-- FOOTER -->
     <footer class="bg-deep-brown text-on-deep-brown border-t border-soft-gold/30 pt-14 pb-8">
       <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-10 border-b border-soft-gold/25">
-        <!-- Left: Brand -->
+
         <div class="md:col-span-5 flex flex-col gap-gutter-md">
           <div class="flex items-center gap-gutter-sm">
             <div class="bg-cream rounded-lg px-2.5 py-1.5 inline-flex items-center justify-center">
               <img src="logo-kipang.png" alt="Logo KIPANG" class="h-10 w-auto object-contain">
             </div>
-            <span data-design-text-token="headline-md" class="font-headline text-headline-md text-cream">KIPANG</span>
+            <span class="font-headline text-headline-md text-cream">KIPANG</span>
           </div>
-          <p data-design-text-token="body-md" class="font-body text-body-md text-cream/85 max-w-sm text-pretty">
+          <p class="font-body text-body-md text-cream/85 max-w-sm">
             UMKM olahan pisang lokal yang menghadirkan pisang kipas dan beragam camilan pisang khas Nusantara.
           </p>
-          <p data-design-text-token="title-md" class="font-headline text-title-md text-banana-gold">
-            &#34;Renyah di Luar, Lembut di Dalam.&#34;
-          </p>
+          <p class="font-headline text-title-md text-banana-gold">"Renyah di Luar, Lembut di Dalam."</p>
         </div>
 
-        <!-- Center: Quick Links -->
         <div class="md:col-span-3 flex flex-col gap-gutter-sm">
-          <h3 data-design-text-token="title-md" class="font-body text-title-md text-cream mb-1">Navigasi</h3>
-          <a href="#beranda" data-design-text-token="body-md" class="font-body text-body-md text-cream/80 hover:text-banana-gold transition-colors duration-state-change">Beranda</a>
-          <a href="#tentang-kami" data-design-text-token="body-md" class="font-body text-body-md text-cream/80 hover:text-banana-gold transition-colors duration-state-change">Tentang Kami</a>
-          <a href="#produk" data-design-text-token="body-md" class="font-body text-body-md text-cream/80 hover:text-banana-gold transition-colors duration-state-change">Produk</a>
-          <a href="#keunggulan" data-design-text-token="body-md" class="font-body text-body-md text-cream/80 hover:text-banana-gold transition-colors duration-state-change">Keunggulan</a>
-          <a href="#kontak" data-design-text-token="body-md" class="font-body text-body-md text-cream/80 hover:text-banana-gold transition-colors duration-state-change">Kontak</a>
+          <h3 class="font-body text-title-md text-cream mb-1">Navigasi</h3>
+          <a href="#beranda" class="font-body text-body-md text-cream/80 hover:text-banana-gold">Beranda</a>
+          <a href="#tentang-kami" class="font-body text-body-md text-cream/80 hover:text-banana-gold">Tentang Kami</a>
+          <a href="#produk" class="font-body text-body-md text-cream/80 hover:text-banana-gold">Produk</a>
+          <a href="#keunggulan" class="font-body text-body-md text-cream/80 hover:text-banana-gold">Keunggulan</a>
+          <a href="#kontak" class="font-body text-body-md text-cream/80 hover:text-banana-gold">Kontak</a>
         </div>
 
-        <!-- Right: Channels -->
         <div class="md:col-span-4 flex flex-col gap-gutter-sm">
-          <h3 data-design-text-token="title-md" class="font-body text-title-md text-cream mb-1">Kanal KIPANG</h3>
-          <a href="https://wa.me/628884698793" target="_blank" rel="noopener noreferrer" data-design-text-token="body-md" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-banana-gold hover:text-cream transition-colors duration-state-change">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <h3 class="font-body text-title-md text-cream mb-1">Kanal KIPANG</h3>
+          <a href="https://wa.me/628884698793" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-gutter-sm font-body text-body-md text-banana-gold hover:text-cream">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
             <span>WhatsApp: 0888 4698 793</span>
           </a>
-          <span data-design-text-token="body-md" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-cream/80">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <a href="https://shopee.co.id/" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-gutter-sm font-body text-body-md text-cream/80 hover:text-banana-gold">
+            <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
             <span>Shopee: KIPANG</span>
-          </span>
-          <span data-design-text-token="body-md" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-cream/80">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+          </a>
+          <span class="inline-flex items-center gap-gutter-sm font-body text-body-md text-cream/80">
+            <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
             <span>Instagram: KIPANG</span>
           </span>
-          <span data-design-text-token="body-md" class="inline-flex items-center gap-gutter-sm font-body text-body-md text-cream/80">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+          <span class="inline-flex items-center gap-gutter-sm font-body text-body-md text-cream/80">
+            <span class="material-symbols-outlined" aria-hidden="true">play_circle</span>
             <span>TikTok: KIPANG</span>
           </span>
         </div>
       </div>
 
       <div class="max-w-7xl mx-auto px-gutter-lg md:px-12 pt-gutter-lg text-center md:text-left">
-        <p data-design-text-token="body-md" class="font-body text-body-md text-cream/75">
-          © 2026 KIPANG. All Rights Reserved.
-        </p>
+        <p class="font-body text-body-md text-cream/75">© 2026 KIPANG. All Rights Reserved.</p>
       </div>
     </footer>
 
   </div>
 
+  <!-- JAVASCRIPT -->
   <script>
     (function () {
-      // Mobile navigation toggle
+      // Mobile navigation
       var menuToggle = document.getElementById('mobile-menu-toggle');
       var mobileMenu = document.getElementById('mobile-menu');
       var menuIcon = document.getElementById('mobile-menu-icon');
@@ -841,22 +861,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (menuToggle && mobileMenu && menuIcon) {
         menuToggle.addEventListener('click', function () {
           var isHidden = mobileMenu.classList.contains('hidden');
+
           mobileMenu.classList.toggle('hidden');
-          menuToggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+          menuToggle.setAttribute('aria-expanded', String(isHidden));
+          menuToggle.setAttribute(
+            'aria-label',
+            isHidden ? 'Tutup menu navigasi' : 'Buka menu navigasi'
+          );
           menuIcon.textContent = isHidden ? 'close' : 'menu';
         });
 
-        var navLinks = document.querySelectorAll('.mobile-nav-link');
-        navLinks.forEach(function (link) {
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
           link.addEventListener('click', function () {
             mobileMenu.classList.add('hidden');
             menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Buka menu navigasi');
             menuIcon.textContent = 'menu';
           });
         });
       }
 
-      // Order form validation and WhatsApp redirect
+      // Order form
       var orderForm = document.getElementById('kipang-order-form');
       var errorBox = document.getElementById('order-error');
 
@@ -872,7 +897,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           var name = nameInput.value.trim();
           var phone = phoneInput.value.trim();
           var product = productSelect.value.trim();
-          var qty = parseInt(qtyInput.value, 10);
+          var qty = Number(qtyInput.value);
 
           if (!name) {
             errorBox.textContent = 'Mohon isi nama lengkap kamu terlebih dahulu.';
@@ -895,8 +920,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             return;
           }
 
-          if (isNaN(qty) || qty < 1) {
-            errorBox.textContent = 'Jumlah pesanan minimal 1.';
+          if (!Number.isInteger(qty) || qty < 1 || qty > 999) {
+            errorBox.textContent = 'Jumlah pesanan harus berupa angka antara 1 sampai 999.';
             errorBox.classList.remove('hidden');
             qtyInput.focus();
             return;
@@ -919,5 +944,5 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     })();
   </script>
 
-
-</body></html>
+</body>
+</html>
